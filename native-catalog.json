@@ -1,5 +1,20 @@
 [
   {
+    "tag_name": "native-dev-00000017",
+    "draft": false,
+    "prerelease": true,
+    "assets": [
+      {
+        "name": "SashaNative.snb",
+        "id": 810378293,
+        "state": "uploaded",
+        "size": 308956201,
+        "digest": "sha256:35e2241925a82c75577910757761350af1872ca0282a8416945a0f623c31e265",
+        "browser_download_url": "https://github.com/jvalcantarapro-png/sashastream-releases/releases/download/native-dev-00000017/SashaNative.snb"
+      }
+    ]
+  },
+  {
     "tag_name": "native-dev-00000016",
     "draft": false,
     "prerelease": true,
